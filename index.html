@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Makhana Vibes | Premium Roasted Makhana</title>
+  <title>Makhana Vibes | Premium Roasted Fox Nuts</title>
   <style>
     * {
       margin: 0;
@@ -18,7 +18,7 @@
     }
     header {
       background: #ffffff;
-      padding: 18px 40px;
+      padding: 16px 36px;
       box-shadow: 0 2px 10px rgba(0,0,0,0.05);
       display: flex;
       justify-content: space-between;
@@ -45,8 +45,8 @@
     }
     .hero {
       text-align: center;
-      padding: 70px 20px 40px;
-      max-width: 800px;
+      padding: 60px 20px 40px;
+      max-width: 850px;
       margin: 0 auto;
     }
     .hero h1 {
@@ -59,27 +59,22 @@
     .hero p {
       font-size: 18px;
       color: #6e6e73;
-      margin-bottom: 28px;
+      margin-bottom: 24px;
     }
-    .btn {
-      display: inline-block;
-      background: #2c5e3b;
-      color: #ffffff;
-      padding: 12px 28px;
-      border-radius: 25px;
-      text-decoration: none;
-      font-weight: 600;
-      transition: background 0.2s;
-    }
-    .btn:hover {
-      background: #234c30;
+    .hero-img {
+      width: 100%;
+      max-height: 360px;
+      object-fit: cover;
+      border-radius: 20px;
+      box-shadow: 0 12px 30px rgba(0,0,0,0.1);
+      margin-top: 20px;
     }
     .features {
       display: grid;
       grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
       gap: 20px;
       max-width: 960px;
-      margin: 30px auto 60px;
+      margin: 40px auto;
       padding: 0 20px;
     }
     .card {
@@ -100,15 +95,15 @@
     }
     .section-title {
       text-align: center;
-      font-size: 28px;
+      font-size: 30px;
       font-weight: 700;
-      margin: 40px 0 20px;
+      margin: 60px 0 30px;
       color: #1d1d1f;
     }
     .products {
       display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
-      gap: 24px;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 26px;
       max-width: 960px;
       margin: 0 auto 60px;
       padding: 0 20px;
@@ -117,16 +112,30 @@
       background: #ffffff;
       border: 1px solid #e5e5ea;
       border-radius: 16px;
-      padding: 24px;
-      text-align: center;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.03);
       transition: transform 0.2s, box-shadow 0.2s;
     }
     .product-card:hover {
       transform: translateY(-4px);
-      box-shadow: 0 10px 20px rgba(0,0,0,0.06);
+      box-shadow: 0 12px 24px rgba(0,0,0,0.08);
+    }
+    .product-card img {
+      width: 100%;
+      height: 180px;
+      object-fit: cover;
+    }
+    .product-info {
+      padding: 20px;
+      display: flex;
+      flex-direction: column;
+      flex-grow: 1;
     }
     .product-card .tag {
       display: inline-block;
+      align-self: flex-start;
       font-size: 11px;
       text-transform: uppercase;
       font-weight: 700;
@@ -134,38 +143,45 @@
       color: #2c5e3b;
       padding: 4px 10px;
       border-radius: 12px;
-      margin-bottom: 12px;
+      margin-bottom: 10px;
     }
     .product-card h4 {
-      font-size: 20px;
-      margin-bottom: 8px;
+      font-size: 19px;
+      margin-bottom: 6px;
     }
     .product-card .price {
-      font-size: 22px;
+      font-size: 20px;
       font-weight: 700;
       color: #1d1d1f;
-      margin-bottom: 16px;
+      margin-bottom: 12px;
     }
-    .product-card .buy-btn {
+    .product-card p {
+      font-size: 13px;
+      color: #6e6e73;
+      margin-bottom: 18px;
+      flex-grow: 1;
+    }
+    .buy-btn {
       display: block;
-      background: #1d1d1f;
-      color: #fff;
+      background: #25D366;
+      color: #ffffff;
       padding: 10px;
+      text-align: center;
       border-radius: 8px;
       text-decoration: none;
       font-size: 14px;
       font-weight: 600;
       transition: background 0.2s;
     }
-    .product-card .buy-btn:hover {
-      background: #2c5e3b;
+    .buy-btn:hover {
+      background: #1eb857;
     }
     .contact {
       background: #ffffff;
       border: 1px solid #e5e5ea;
       border-radius: 16px;
-      max-width: 600px;
-      margin: 0 auto 60px;
+      max-width: 650px;
+      margin: 0 auto 70px;
       padding: 40px 24px;
       text-align: center;
     }
@@ -175,7 +191,7 @@
     }
     .contact p {
       color: #6e6e73;
-      margin-bottom: 20px;
+      margin-bottom: 22px;
       font-size: 15px;
     }
     .whatsapp-btn {
@@ -183,7 +199,7 @@
       align-items: center;
       background: #25D366;
       color: #fff;
-      padding: 12px 24px;
+      padding: 12px 28px;
       border-radius: 25px;
       text-decoration: none;
       font-weight: 600;
@@ -212,59 +228,71 @@
   <section class="hero">
     <h1>Pure, Crunchy, Healthy Snacking.</h1>
     <p>Premium farm-fresh fox nuts sourced directly from the wetlands of Bihar, roasted to perfection.</p>
-    <a href="#products" class="btn">Explore Flavors</a>
+    <img src="https://images.unsplash.com/photo-1599599810769-bcde5a160d32?auto=format&fit=crop&w=1000&q=80" alt="Fresh Healthy Snacks" class="hero-img">
   </section>
 
   <section class="features" id="features">
     <div class="card">
       <h3>100% Organic</h3>
-      <p>Naturally harvested with zero artificial additives or preservatives.</p>
+      <p>Naturally harvested fox nuts with zero synthetic preservatives.</p>
     </div>
     <div class="card">
       <h3>High Protein</h3>
-      <p>Rich in fiber, calcium, and antioxidants for clean, guilt-free energy.</p>
+      <p>Rich in essential minerals and antioxidants for guilt-free snacking.</p>
     </div>
     <div class="card">
       <h3>Roasted, Never Fried</h3>
-      <p>Slow roasted with natural olive oil and spices for the crisp crunch.</p>
+      <p>Lightly roasted with pure ingredients for a crisp natural crunch.</p>
     </div>
   </section>
 
-  <h2 class="section-title" id="products">Popular Flavors</h2>
+  <h2 class="section-title" id="products">Our Roasted Flavors</h2>
   <section class="products">
+    <!-- Product 1 -->
     <div class="product-card">
-      <span class="tag">Bestseller</span>
-      <h4>Classic Himalayan Pink Salt</h4>
-      <div class="price">₹149 <span style="font-size: 14px; font-weight: normal; color: #86868b;">/ 100g</span></div>
-      <p style="font-size: 13px; color: #6e6e73; margin-bottom: 16px;">Lightly seasoned with pure Himalayan salt for authentic natural crunch.</p>
-      <a href="#contact" class="buy-btn">Order Now</a>
+      <img src="https://images.unsplash.com/photo-1540420773420-3366772f4999?auto=format&fit=crop&w=600&q=80" alt="Classic Salted">
+      <div class="product-info">
+        <span class="tag">Bestseller</span>
+        <h4>Himalayan Pink Salt</h4>
+        <div class="price">₹149 <span style="font-size: 13px; font-weight: normal; color: #86868b;">/ 100g</span></div>
+        <p>Lightly seasoned with natural pink salt for an authentic, crispy crunch.</p>
+        <a href="https://wa.me/916207493040?text=Hi%20Makhana%20Vibes,%20I%20want%20to%20order%20Himalayan%20Pink%20Salt%20Makhana" target="_blank" class="buy-btn">Order on WhatsApp</a>
+      </div>
     </div>
 
+    <!-- Product 2 -->
     <div class="product-card">
-      <span class="tag">Spicy & Tangy</span>
-      <h4>Fiery Peri Peri</h4>
-      <div class="price">₹159 <span style="font-size: 14px; font-weight: normal; color: #86868b;">/ 100g</span></div>
-      <p style="font-size: 13px; color: #6e6e73; margin-bottom: 16px;">A punchy blend of crushed red peppers and exotic herbs for spice lovers.</p>
-      <a href="#contact" class="buy-btn">Order Now</a>
+      <img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&fit=crop&w=600&q=80" alt="Peri Peri Makhana">
+      <div class="product-info">
+        <span class="tag">Spicy Hit</span>
+        <h4>Fiery Peri Peri</h4>
+        <div class="price">₹159 <span style="font-size: 13px; font-weight: normal; color: #86868b;">/ 100g</span></div>
+        <p>A spicy blend of crushed red chilies and herbs for ultimate snacking flavor.</p>
+        <a href="https://wa.me/916207493040?text=Hi%20Makhana%20Vibes,%20I%20want%20to%20order%20Fiery%20Peri%20Peri%20Makhana" target="_blank" class="buy-btn">Order on WhatsApp</a>
+      </div>
     </div>
 
+    <!-- Product 3 -->
     <div class="product-card">
-      <span class="tag">Favorite</span>
-      <h4>Cream & Garden Onion</h4>
-      <div class="price">₹159 <span style="font-size: 14px; font-weight: normal; color: #86868b;">/ 100g</span></div>
-      <p style="font-size: 13px; color: #6e6e73; margin-bottom: 16px;">Rich velvety sour cream flavor infused with spring herbs and chives.</p>
-      <a href="#contact" class="buy-btn">Order Now</a>
+      <img src="https://images.unsplash.com/photo-1505253758473-96b3015f21c9?auto=format&fit=crop&w=600&q=80" alt="Cream and Onion">
+      <div class="product-info">
+        <span class="tag">Mild & Rich</span>
+        <h4>Cream & Garden Onion</h4>
+        <div class="price">₹159 <span style="font-size: 13px; font-weight: normal; color: #86868b;">/ 100g</span></div>
+        <p>Velvety smooth sour cream taste infused with fresh spring herbs.</p>
+        <a href="https://wa.me/916207493040?text=Hi%20Makhana%20Vibes,%20I%20want%20to%20order%20Cream%20and%20Onion%20Makhana" target="_blank" class="buy-btn">Order on WhatsApp</a>
+      </div>
     </div>
   </section>
 
   <section class="contact" id="contact">
-    <h3>Want Fresh Batches or Bulk Orders?</h3>
-    <p>Reach out directly for customized packing, gift hampers, or retail orders.</p>
-    <a href="https://wa.me/" target="_blank" class="whatsapp-btn">💬 Chat on WhatsApp</a>
+    <h3>Direct WhatsApp Inquiry</h3>
+    <p>Fresh batches, custom flavors, or bulk orders ke liye directly WhatsApp par connect karein.</p>
+    <a href="https://wa.me/916207493040?text=Hi%20Makhana%20Vibes,%20I%20have%20an%20inquiry%20regarding%20orders" target="_blank" class="whatsapp-btn">💬 Chat on WhatsApp</a>
   </section>
 
   <footer>
-    <p>&copy; 2026 Makhana Vibes. Crafted with pure freshness from Bihar.</p>
+    <p>&copy; 2026 Makhana Vibes. Sourced with freshness from Bihar.</p>
   </footer>
 
 </body>
